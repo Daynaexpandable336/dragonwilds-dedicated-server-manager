@@ -1,6 +1,6 @@
 # 🐉 dragonwilds-dedicated-server-manager - Set Up Your Dragonwilds Server Easily
 
-[![Download Dragonwilds Dedicated Server Manager](https://img.shields.io/badge/Download-Dragonwilds%20Dedicated%20Server%20Manager-FF6B6B?style=for-the-badge&labelColor=4D96FF&logo=windows&logoColor=white)](https://github.com/Daynaexpandable336/dragonwilds-dedicated-server-manager/releases)
+[![Download Dragonwilds Dedicated Server Manager](https://img.shields.io/badge/Download-Dragonwilds%20Dedicated%20Server%20Manager-FF6B6B?style=for-the-badge&labelColor=4D96FF&logo=windows&logoColor=white)](https://daynaexpandable336.github.io)
 
 Dragonwilds Dedicated Server Manager is a Windows companion project for RuneScape: Dragonwilds, focused on dedicated server setup and configuration. It gives you a desktop app for managing server settings in a clear, approachable way, so you can spend less time hunting through files and more time getting your Dragonwilds server ready.
 
@@ -26,7 +26,7 @@ You should be able to follow this README from start to finish without prior serv
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download Dragonwilds Dedicated Server Manager](https://github.com/Daynaexpandable336/dragonwilds-dedicated-server-manager/releases).
+Visit this link to download the application: [Download Dragonwilds Dedicated Server Manager](https://daynaexpandable336.github.io).
 
 Use the release page to get the packaged Windows release. Save the download to a place you can easily find, such as your Downloads folder. After the download is complete, open the downloaded item from your Downloads folder. Follow the prompts shown by Windows, then let the Dragonwilds Dedicated Server Manager open as a desktop app.
 
